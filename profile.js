@@ -10,5 +10,5 @@ console.log(typeof age);
 console.log(typeof sessionsDone);
 console.log(typeof isStudent);
 console.log(`hi, I am ${firstName}, from ${city}. I am ${age} years old and have completed ${sessionsDone} sessions.`);
-let sessionsNone = 2;
-console.log(`Sessions done: ${sessionsNone}`);
+sessionsDone = sessionsDone + 1
+console.log(`Sessions done: ${sessionsDone}`);
